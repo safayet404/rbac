@@ -150,3 +150,7 @@ Without the variable the tests are skipped. `TestSpatieParity` replays random
 changes recorded from the real Spatie package (`testdata/spatie.json`) and
 compares the schema, the rows and every user's permissions after each one.
 `testdata/spatie.php` records them again.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
